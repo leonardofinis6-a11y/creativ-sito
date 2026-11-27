@@ -952,25 +952,56 @@ body:before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;bac
  section[id]{scroll-margin-top:7.5rem}
 }
 
-/* attrezzatura professionale (con il drone in evidenza) */
+/* attrezzatura professionale: scheda tecnica, drone in evidenza con mirino */
 .kit{margin-top:clamp(4rem,8vw,6.5rem)}
 .kith{display:grid;gap:1.6rem;margin-bottom:clamp(2rem,4vw,3rem)}
 .kith h3{font-size:clamp(2.6rem,6vw,5.2rem)}
-.kitg{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.1rem}
-.kitg li{--x:50%;--y:0%;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;gap:.55rem;min-height:15rem;padding:clamp(1.4rem,2.2vw,2rem);border-radius:22px;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(160%);backdrop-filter:blur(22px) saturate(160%);border:1px solid var(--glass-b);box-shadow:inset 0 1px 0 var(--hi);transition:opacity 1.1s var(--ease),transform .7s var(--ease),border-color .4s}
-.kitg li:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(380px circle at var(--x) var(--y),rgba(232,72,26,.2),transparent 55%);opacity:0;transition:opacity .4s}
-.kitg li:hover{border-color:var(--b2)}.kitg li:hover:before{opacity:1}
-.kitg svg{width:2.8rem;height:2.8rem;margin-bottom:auto;fill:none;stroke:var(--o);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.kitg h4{padding-top:1.4rem;font:900 clamp(1.4rem,1.9vw,1.8rem)/.95 var(--cd);text-transform:uppercase}
-.kitg p{color:var(--m);font-size:.95rem}
-.kitg .kd1{grid-column:span 2;grid-row:span 2;justify-content:flex-end;background:linear-gradient(150deg,rgba(232,72,26,.32),var(--glass) 62%);border-color:rgba(232,72,26,.5)}
-.kitg .kd1 svg{width:6rem;height:6rem;stroke-width:1.2}
-.kitg .kd1 h4{padding-top:.2rem;font-size:clamp(2.2rem,4vw,3.6rem)}
-.kitg .kd1 p{max-width:26rem;font-size:1.02rem}
-.kitg .kt{font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
-.kitg .kd1 .btn{align-self:flex-start;margin-top:.8rem}
-@media (max-width:900px){.kitg{grid-template-columns:repeat(2,minmax(0,1fr))}.kitg li{min-height:13rem}}
-@media (max-width:560px){.kitg{grid-template-columns:minmax(0,1fr)}.kitg .kd1{grid-column:auto;grid-row:auto}.kitg li{min-height:0}.kitg svg{margin-bottom:.4rem}.kitg h4{padding-top:.4rem}.kitg .kd1 .btn{width:100%}.kitg li:not(.kd1){-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(var(--bg2c),.82)}}
+.kxp{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-radius:28px;overflow:hidden;background:var(--glass);border:1px solid var(--glass-b);box-shadow:inset 0 1px 0 var(--hi),0 60px 120px -70px rgba(232,72,26,.45)}
+.kxd{display:flex;flex-direction:column;gap:.9rem;padding:clamp(1.3rem,2.8vw,2.4rem);background:linear-gradient(155deg,rgba(232,72,26,.2),transparent 62%);border-right:1px solid var(--b)}
+.kxv{position:relative;aspect-ratio:16/10;margin-bottom:.5rem;border-radius:16px;overflow:hidden;border:1px solid var(--b);background:linear-gradient(rgba(var(--tc),.06) 1px,transparent 1px) 0 33.33%/100% 33.33%,linear-gradient(90deg,rgba(var(--tc),.06) 1px,transparent 1px) 33.33% 0/33.33% 100%,radial-gradient(ellipse at 50% 58%,rgba(232,72,26,.2),transparent 66%),rgba(var(--bgc),.6)}
+.kxc{position:absolute;width:1.1rem;height:1.1rem;border:0 solid var(--o)}
+.kxc:nth-child(1){left:.7rem;top:.7rem;border-width:2px 0 0 2px}.kxc:nth-child(2){right:.7rem;top:.7rem;border-width:2px 2px 0 0}
+.kxc:nth-child(3){left:.7rem;bottom:.7rem;border-width:0 0 2px 2px}.kxc:nth-child(4){right:.7rem;bottom:.7rem;border-width:0 2px 2px 0}
+.kxrec,.kxtc{position:absolute;top:1rem;font:500 .62rem/1 var(--mono);letter-spacing:.16em;color:var(--t)}
+.kxrec{left:2.2rem;display:flex;align-items:center;gap:.4rem}.kxtc{right:2.2rem;color:var(--m)}
+.kxrec i{width:.45rem;height:.45rem;border-radius:50%;background:#E8481A;animation:kxbl 1.2s steps(2) infinite}
+.kxx{position:absolute;left:50%;top:50%;width:1.4rem;height:1.4rem;translate:-50% -50%;background:linear-gradient(var(--m),var(--m)) center/100% 1px no-repeat,linear-gradient(var(--m),var(--m)) center/1px 100% no-repeat;opacity:.45}
+.kxdr{position:absolute;left:50%;top:52%;width:64%;translate:-50% -50%;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:kxfl 4.5s ease-in-out infinite}
+.kxa{stroke:var(--t);stroke-width:5}
+.kxb{stroke:var(--t);stroke-width:1.6;fill:rgb(var(--bgc))}
+.kxm{fill:var(--t)}
+.kxg{stroke:rgba(var(--tc),.18);stroke-width:1;stroke-dasharray:3 4}
+.kxr{stroke:var(--o);stroke-width:2.4;transform-box:fill-box;transform-origin:center;animation:kxsp .28s linear infinite}
+.kxcam{stroke:var(--t);stroke-width:1.6;fill:rgb(var(--bgc))}.kxle{fill:#E8481A}
+.kxk{display:flex;align-items:center;gap:.6rem;font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
+.kxk span{padding:.25rem .5rem;border:1px solid currentColor;border-radius:6px}
+.kxd h4{font:900 clamp(2.2rem,4.2vw,3.6rem)/.9 var(--cd);text-transform:uppercase}
+.kxs{max-width:26rem;color:var(--m)}
+.kxt{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
+.kxt li{padding:.4rem .75rem;border:1px solid var(--b2);border-radius:100px;font:500 .72rem/1 Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--t)}
+.kxd .btn{align-self:flex-start;margin-top:.5rem}
+.kxl{display:flex;flex-direction:column;padding:clamp(1.3rem,2.8vw,2.4rem)}
+.kxlh{display:flex;justify-content:space-between;gap:1rem;padding-bottom:1rem;font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
+.kxl ol{list-style:none;display:flex;flex-direction:column;flex:1}
+.kxi{display:grid;grid-template-columns:2.2rem 2.6rem minmax(0,1fr);align-items:start;gap:.9rem;flex:1;padding:1.25rem .6rem;margin:0 -.6rem;border-top:1px solid var(--b);transition:background .35s,border-color .35s}
+.kxi:hover{background:rgba(232,72,26,.08)}
+.kxn{padding-top:.3rem;font:500 .72rem var(--mono);letter-spacing:.1em;color:var(--m);transition:color .35s}
+.kxi:hover .kxn{color:var(--o2)}
+.kxi svg{width:2.4rem;height:2.4rem;fill:none;stroke:var(--o);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.kxh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem .8rem;margin-bottom:.3rem}
+.kxh b{font:900 clamp(1.3rem,1.8vw,1.6rem)/1 var(--cd);text-transform:uppercase;color:var(--t)}
+.kxu{font:500 .62rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
+.kxi p:not(.kxh){color:var(--m);font-size:.95rem;line-height:1.55}
+.kxf{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--b)}
+.kxf li{display:flex;align-items:center;gap:.7rem;padding:1.1rem clamp(1.3rem,2.8vw,2.4rem);font:500 .74rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--t)}
+.kxf li+li{border-left:1px solid var(--b)}
+.kxf li:before{content:'';flex:none;width:.45rem;height:.45rem;border-radius:50%;background:var(--o)}
+@keyframes kxsp{to{transform:rotate(360deg)}}
+@keyframes kxfl{50%{translate:-50% -54%}}
+@keyframes kxbl{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.kxdr,.kxr,.kxrec i{animation:none}}
+@media (max-width:900px){.kxp{grid-template-columns:minmax(0,1fr)}.kxd{border-right:0;border-bottom:1px solid var(--b)}.kxf{grid-template-columns:minmax(0,1fr)}.kxf li+li{border-left:0;border-top:1px solid var(--b)}}
+@media (max-width:560px){.kxp{border-radius:22px}.kxd .btn{align-self:stretch}.kxi{grid-template-columns:2.3rem minmax(0,1fr);gap:.8rem;padding:1.1rem .4rem;margin:0 -.4rem}.kxn{display:none}.kxi svg{width:2.1rem;height:2.1rem}.kxh{flex-direction:column;align-items:flex-start;gap:.35rem}.kxrec{left:2rem}.kxtc{right:2rem}.kxp{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(var(--bg2c),.82)}}
 
 /* ================= AI & AUTOMAZIONI ================= */
 #ai{--ai-bg:#0E0D0D;--ai-t:#F5F2ED;--ai-m:#A39D95;--ai-line:rgba(245,242,237,.09);--ai-ok:#5BCB8C}
@@ -1121,6 +1152,8 @@ body.lock #sb{transform:translateY(110%)}
  /* servizi: le card si fermano sotto header + barra rapida, ed è opaca (niente testo che traspare) */
  .sv .srow{top:calc(var(--hdr) + var(--i)*11px)}
 }
+/* siti web: il telefono che scorre si ferma sotto header + barra rapida, non sotto il solo header */
+@media (max-width:900px){.wfp{top:var(--hdr)}}
 .sv .srow{background:linear-gradient(165deg,rgb(var(--bg2c)),rgb(var(--bgc)))}
 @media (min-width:641px){.fq summary .qn{position:static;display:block;opacity:1;transform:none;padding:0;border:0;background:none;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:none}}
 
@@ -1139,6 +1172,45 @@ body.lock #sb{transform:translateY(110%)}
  #sb .btn{min-height:3.1rem}#sb .wa{width:3.1rem;height:3.1rem}
 }
 @media (max-width:360px){#menu nav a{min-height:2.85rem}#qn a{padding:0 .55rem;letter-spacing:.05em}}
+
+/* ================= LIQUID GLASS · siti web: mockup + 4 passaggi ================= */
+.wbs{display:grid;gap:.65rem;border-bottom:0}
+.wbs li{border-top:0;border-radius:20px;overflow:hidden;isolation:isolate;background:linear-gradient(140deg,rgba(var(--tc),.075),rgba(var(--tc),.02) 55%,rgba(var(--tc),.045));border:1px solid rgba(var(--tc),.1);-webkit-backdrop-filter:blur(18px) saturate(170%);backdrop-filter:blur(18px) saturate(170%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.18),0 24px 50px -36px rgba(0,0,0,.7);transition:background .5s var(--ease),border-color .5s,box-shadow .5s}
+.wbs li:before{content:'';position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 0% 0%,rgba(255,255,255,.1),transparent 45%);pointer-events:none}
+.wbs li:after{left:1.2rem;right:1.2rem;bottom:0;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--o),var(--o2))}
+.wbs .on{background:linear-gradient(140deg,rgba(232,72,26,.24),rgba(var(--tc),.05) 58%,rgba(232,72,26,.08));border-color:rgba(232,72,26,.42);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),inset 0 -1px 0 rgba(0,0,0,.2),0 30px 60px -32px rgba(232,72,26,.6)}
+.wbs button{align-items:center;gap:1rem;padding:1.05rem 1.2rem;font-size:clamp(1.5rem,2.3vw,2.2rem);color:rgba(var(--tc),.62)}
+.wbs button span{flex:none;display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;border:1px solid rgba(var(--tc),.16);background:rgba(var(--tc),.05);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);font-size:.68rem;color:rgba(var(--tc),.7);transition:background .4s,border-color .4s,color .4s,box-shadow .4s}
+.wbs .on button span{background:var(--o);border-color:var(--o);color:#fff;box-shadow:0 6px 16px -6px rgba(232,72,26,.8),inset 0 1px 0 rgba(255,255,255,.35)}
+.wbs button:after{content:'';margin-left:auto;flex:none;width:.55rem;height:.55rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-25%) rotate(45deg);opacity:.5;transition:transform .45s var(--ease),opacity .3s}
+.wbs .on button:after{transform:translateY(15%) rotate(-135deg);opacity:.9}
+.wbd p{padding:0 1.2rem 0 4.5rem;margin-bottom:1.35rem}
+.wbr{margin-top:1rem;padding:.65rem 1.1rem;border-radius:100px;border:1px solid rgba(var(--tc),.14);background:rgba(var(--tc),.05);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.wbr:hover{border-color:rgba(232,72,26,.5)}
+#wb .wbv{border-radius:26px;background:linear-gradient(150deg,rgba(var(--tc),.09),rgba(var(--tc),.02) 50%,rgba(232,72,26,.08)),rgba(var(--bg2c),.6);border:1px solid rgba(var(--tc),.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 -1px 0 rgba(0,0,0,.25),0 50px 100px -50px rgba(0,0,0,.8),0 40px 90px -60px rgba(232,72,26,.5)}
+#wb .wbv:after{content:'';position:absolute;inset:0;z-index:5;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.07) 47%,transparent 60%) -150% 0/250% 100% no-repeat;animation:wbsh 8s ease-in-out infinite}
+@keyframes wbsh{0%,55%{background-position:-150% 0}100%{background-position:150% 0}}
+#wb .wbto{background:rgba(var(--bgc),.5);-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);border:1px solid rgba(var(--tc),.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 2cqw 5cqw -1cqw rgba(0,0,0,.55)}
+#wb .wbph{border-color:rgba(255,255,255,.24);box-shadow:inset 0 0 0 .35cqw rgba(255,255,255,.04),inset 0 1px 0 rgba(255,255,255,.2),0 3cqw 6cqw -1.5cqw rgba(0,0,0,.65)}
+@media (max-width:560px){.wbd p{padding:0 1.2rem}.wbs button{padding:.95rem 1rem;gap:.85rem}.wbs button span{width:2.1rem;height:2.1rem}.wbs li:after{left:1rem;right:1rem}}
+@media (prefers-reduced-motion:reduce){#wb .wbv:after{animation:none;opacity:0}}
+
+/* ================= FOTO NELLO SFONDO · si fondono con lo sfondo esistente ================= */
+.sbgp{isolation:isolate}
+.kit.sbgp{position:relative}
+.sbg{position:absolute;inset:0;z-index:-1;pointer-events:none;background:center/cover no-repeat;opacity:var(--sbo,.3);filter:saturate(.85) contrast(1.05);-webkit-mask-image:radial-gradient(ellipse 70% 62% at var(--sbx,50%) 48%,#000 18%,rgba(0,0,0,.45) 48%,transparent 74%);mask-image:radial-gradient(ellipse 70% 62% at var(--sbx,50%) 48%,#000 18%,rgba(0,0,0,.45) 48%,transparent 74%)}
+.sb1{background-image:url(media/studio-reception.jpg);--sbx:62%;background-position:40% 50%;--sbo:.42}
+.sb2{inset:-6rem calc(var(--g)*-1) auto;height:min(80vh,44rem);background-image:url(media/studio-camera.jpg);--sbx:42%;background-position:30% 55%;--sbo:.26}
+.sb3{background-image:url(media/studio-brand.jpg);--sbx:62%;background-position:70% 50%;--sbo:.5;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.15)}.sb3:after{display:none}
+.sbg:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgb(var(--bgc)) 0,transparent 22%,transparent 78%,rgb(var(--bgc)) 100%)}
+:root[data-theme="light"] .sbg{--sbo:.14;mix-blend-mode:multiply;filter:grayscale(.3) contrast(1.05)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .sbg{--sbo:.14;mix-blend-mode:multiply;filter:grayscale(.3) contrast(1.05)}}
+@media (max-width:760px){.sbg{-webkit-mask-image:radial-gradient(ellipse 95% 55% at 50% 45%,#000 20%,rgba(0,0,0,.4) 55%,transparent 80%);mask-image:radial-gradient(ellipse 95% 55% at 50% 45%,#000 20%,rgba(0,0,0,.4) 55%,transparent 80%)}.sb2{height:28rem}}
+
+/* nome del ristorante d'esempio nel mockup */
+.wbn .lg{display:flex;align-items:center;width:auto;min-width:8cqw;height:auto;min-height:1.6cqw;border-radius:.5cqw}
+.wbn .lg b{font:400 max(2.2cqw,.62rem)/1 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;white-space:nowrap;color:transparent;transition:color .7s}
+.st2 .wbn .lg{background:none}.st2 .wbn .lg b{color:var(--pp)}
 </style>
 </head>
 <body>
@@ -1196,7 +1268,7 @@ body.lock #sb{transform:translateY(110%)}
 
 <div class="mq" aria-hidden="true"><div id="mqi"></div></div>
 
-<section class="mani" id="manifesto" aria-label="Manifesto"><div class="w">
+<section class="mani sbgp" id="manifesto" aria-label="Manifesto"><div class="sbg sb1" aria-hidden="true"></div><div class="w">
  <div class="lab"><b>(01)</b>Manifesto</div>
  <p class="mt" id="mt">Non vendiamo post. Costruiamo la presenza che fa *scegliere *te al posto dei concorrenti, con strategia, contenuti e tecnologia che lavorano insieme per far crescere la tua attività.</p>
 </div></section>
@@ -1228,9 +1300,9 @@ body.lock #sb{transform:translateY(110%)}
    <div class="wbw">
     <div class="wbb"><i></i><i></i><i></i><span class="wbu"><b class="u1">bozza.html</b><b class="u2"><svg viewBox="0 0 16 16"><rect x="3.5" y="7" width="9" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>tuaattivita.it</b></span><span class="wbon">Online</span></div>
     <div class="wbp"><div class="wbsc">
-     <div class="wbk wbn" data-l="menu"><i class="lg"></i><span class="wbm tx">Menù</span><span class="wbm tx">Chi siamo</span><span class="wbm tx">Recensioni</span><span class="wbm tx">Contatti</span><i class="ct"></i></div>
+     <div class="wbk wbn" data-l="menu"><i class="lg"><b>Cala Ventosa</b></i><span class="wbm tx">Menù</span><span class="wbm tx">Chi siamo</span><span class="wbm tx">Recensioni</span><span class="wbm tx">Contatti</span><i class="ct"></i></div>
      <div class="wbhe">
-      <div class="wbk wbht" data-l="titolo + bottone"><span class="wbey tx">Osteria di mare · dal porto</span><b class="wbh"><span>Cucina<br>di mare</span></b><i class="wbl"></i><i class="wbl s"></i><span class="wbsr">★★★★★<em class="tx">Recensioni Google</em></span><span class="wbbts"><span class="wbbt">Prenota un tavolo</span><span class="wbbt o">Vedi il menù</span></span></div>
+      <div class="wbk wbht" data-l="titolo + bottone"><span class="wbey tx">Cala Ventosa · osteria di mare</span><b class="wbh"><span>Cucina<br>di mare</span></b><i class="wbl"></i><i class="wbl s"></i><span class="wbsr">★★★★★<em class="tx">Recensioni Google</em></span><span class="wbbts"><span class="wbbt">Prenota un tavolo</span><span class="wbbt o">Vedi il menù</span></span></div>
       <div class="wbk wbim" data-l="foto"><img src="media/web-camogli.jpg" alt="" loading="lazy" decoding="async"></div>
      </div>
      <div class="wbk wbmn" data-l="menù"><b class="wbs2"><span class="tx">Il menù di oggi</span></b><div class="wbco">
@@ -1261,7 +1333,7 @@ body.lock #sb{transform:translateY(110%)}
    <div class="wfs on"><small>Il tuo stile</small><div class="wf0c"><i></i><i></i><i></i><i></i></div><b class="wf0a">Aa</b><div class="wf0f"><span>Titoli</span><span>Testi</span></div><span class="wfbt">Il tuo pulsante</span></div>
    <div class="wfs wf1"><img src="media/web-camogli.jpg" alt="" loading="lazy" decoding="async"><div><small>Osteria di mare</small><b>Cucina<br>di mare</b><span class="wfbt">Prenota un tavolo</span></div></div>
    <div class="wfs wf2"><svg viewBox="0 0 48 48"><path d="M27 4L11 27h12l-2 17 16-23H25z"/></svg><b>Si apre subito</b><i class="wf2b"><i></i></i><small>anche con poca rete</small></div>
-   <div class="wfs wf3"><div class="wf3s"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>ristorante sul mare</span></div><div class="wf3r"><small>tuaattivita.it</small><b>Cucina di mare · Osteria dal porto</b><i></i><i></i></div><div class="wf3r d"><i></i><i></i><i></i></div><div class="wf3r d"><i></i><i></i><i></i></div></div>
+   <div class="wfs wf3"><div class="wf3s"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><span>ristorante sul mare</span></div><div class="wf3r"><small>tuaattivita.it</small><b>Cala Ventosa · Cucina di mare</b><i></i><i></i></div><div class="wf3r d"><i></i><i></i><i></i></div><div class="wf3r d"><i></i><i></i><i></i></div></div>
    <div class="wfs wf4"><small>Contattaci</small><div><span class="wa"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg>WhatsApp</span><span><svg viewBox="0 0 24 24"><path d="M6 3h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg>Chiama</span><span><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.800-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Mappa</span><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Scrivici</span></div></div>
    <div class="wfs wf5"><div><span><img src="media/web-pesto.jpg" alt="" loading="lazy" decoding="async"></span><span class="pl"><img src="media/web-terrazza.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="media/web-scoglio.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="media/web-focaccia.jpg" alt="" loading="lazy" decoding="async"></span></div><b>I nostri piatti</b><i></i><i></i></div>
   </div></div>
@@ -1364,15 +1436,40 @@ body.lock #sb{transform:translateY(110%)}
   <p class="stkh" aria-hidden="true"><span>Tocca per aprire</span><b id="stkn"></b></p>
  </div>
  <div class="stkx"><button type="button" class="btn sm g" id="stkr" hidden><span class="tx"><span>Richiudi</span></span></button></div>
- <div class="kit">
-  <div class="kith"><div class="lab rv"><b>—</b>Attrezzatura professionale</div><div class="shr"><h3 class="rv">Tutto quello che serve,<br><span class="it">lo portiamo noi.</span></h3><p class="lead rv">Veniamo da te con l’attrezzatura professionale: la qualità si vede, e si sente.</p></div></div>
-  <ul class="kitg">
-   <li class="kd1 rv" data-spot><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="20" width="12" height="8" rx="2"/><path d="M18 22l-8-6M30 22l8-6M18 26l-8 6M30 26l8 6"/><ellipse cx="9" cy="14" rx="7" ry="1.8"/><ellipse cx="39" cy="14" rx="7" ry="1.8"/><ellipse cx="9" cy="34" rx="7" ry="1.8"/><ellipse cx="39" cy="34" rx="7" ry="1.8"/><circle cx="24" cy="31.5" r="2.4"/></svg><p class="kt">Anche dall’alto</p><h4>Riprese con drone</h4><p>Riprese aeree per qualsiasi tipo di lavoro: attività, strutture ricettive, immobili, eventi e cantieri.</p><a class="btn" href="https://wa.me/393392488218?text=Ciao%20Creativ%20Agency%2C%20vorrei%20informazioni%20sulle%20riprese%20con%20drone" target="_blank" rel="noopener"><span class="tx"><span>Chiedi informazioni</span></span></a></li>
-   <li class="rv" data-spot style="--d:.06s"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="26" height="20" rx="3"/><circle cx="19" cy="25" r="5.5"/><path d="M32 21l10-5v18l-10-5"/><path d="M10 15v-3h8v3"/></svg><h4>Videocamere professionali</h4><p>Immagini nitide e colori curati, per video che si distinguono da quelli fatti col telefono.</p></li>
-   <li class="rv" data-spot style="--d:.12s"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V30"/><path d="M18 44h12"/><path d="M24 30c-6 0-9-3-9-8"/><path d="M15 22h-3"/><rect x="26" y="8" width="14" height="10" rx="2"/><path d="M24 30c5 0 8-4 8-12"/><circle cx="33" cy="13" r="2.5"/></svg><h4>Stabilizzatori</h4><p>Movimenti fluidi e senza scossoni, anche quando ci muoviamo con te nel locale.</p></li>
-   <li class="rv" data-spot style="--d:.18s"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="16" rx="2"/><path d="M16 10h16M16 14h16M16 18h16"/><path d="M24 22v20M16 44l8-6 8 6"/></svg><h4>Luci</h4><p>Luci professionali per far rendere al meglio l’ambiente, i prodotti e le persone.</p></li>
-   <li class="rv" data-spot style="--d:.24s"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="5" width="12" height="20" rx="6"/><path d="M13 21a11 11 0 0 0 22 0"/><path d="M24 32v10M17 43h14"/><path d="M18 12h4M18 17h4"/></svg><h4>Microfoni professionali</h4><p>Audio pulito per interviste e video parlati: si capisce ogni parola.</p></li>
-  </ul>
+ <div class="kit sbgp"><div class="sbg sb2" aria-hidden="true"></div>
+  <div class="kith"><div class="lab rv"><b>—</b>Attrezzatura professionale</div><div class="shr"><h3 class="rv">Tutto quello che serve,<br><span class="it">lo portiamo noi.</span></h3><p class="lead rv">Veniamo da te con attrezzatura professionale di ultima generazione: la qualità si vede, e si sente.</p></div></div>
+  <div class="kxp rv">
+   <div class="kxd">
+    <div class="kxv" aria-hidden="true">
+     <i class="kxc"></i><i class="kxc"></i><i class="kxc"></i><i class="kxc"></i>
+     <span class="kxrec"><i></i>REC</span><span class="kxtc">DJI · 00:00:24:12</span><span class="kxx"></span>
+     <svg class="kxdr" viewBox="0 0 240 150" aria-hidden="true">
+       <path class="kxa" d="M120 75L62 38M120 75l58-37M120 75L62 112M120 75l58 37"/>
+       <circle class="kxm" cx="62" cy="38" r="7"/><circle class="kxm" cx="178" cy="38" r="7"/><circle class="kxm" cx="62" cy="112" r="7"/><circle class="kxm" cx="178" cy="112" r="7"/>
+       <circle class="kxg" cx="62" cy="38" r="26"/><circle class="kxg" cx="178" cy="38" r="26"/><circle class="kxg" cx="62" cy="112" r="26"/><circle class="kxg" cx="178" cy="112" r="26"/>
+       <g class="kxr"><path d="M40 38h44"/></g><g class="kxr" style="animation-delay:-.1s"><path d="M156 38h44"/></g><g class="kxr" style="animation-delay:-.2s"><path d="M40 112h44"/></g><g class="kxr" style="animation-delay:-.05s"><path d="M156 112h44"/></g>
+       <rect class="kxb" x="100" y="58" width="40" height="34" rx="9"/>
+       <circle class="kxcam" cx="120" cy="99" r="6"/><circle cx="120" cy="99" r="2.2" class="kxle"/>
+       <path class="kxb" d="M108 66h24"/>
+      </svg>
+    </div>
+    <p class="kxk"><span>01</span>Drone DJI · Anche dall’alto</p>
+    <h4>Riprese con drone</h4>
+    <p class="kxs">Riprese aeree per qualsiasi tipo di lavoro.</p>
+    <ul class="kxt"><li>Attività</li><li>Strutture ricettive</li><li>Immobili</li><li>Eventi</li><li>Cantieri</li></ul>
+    <a class="btn" href="https://wa.me/393392488218?text=Ciao%20Creativ%20Agency%2C%20vorrei%20informazioni%20sulle%20riprese%20con%20drone" target="_blank" rel="noopener"><span class="tx"><span>Chiedi informazioni</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
+   </div>
+   <div class="kxl">
+    <p class="kxlh"><span>Il resto del kit</span><span>04 strumenti</span></p>
+    <ol>
+    <li class="kxi rv" style="--d:.04s"><span class="kxn">02</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="26" height="20" rx="3"/><circle cx="19" cy="25" r="5.5"/><path d="M32 21l10-5v18l-10-5"/><path d="M10 15v-3h8v3"/></svg><div><p class="kxh"><b>Videocamere professionali</b><span class="kxu">Ripresa</span></p><p>Immagini nitide e colori curati, per video che si distinguono da quelli fatti col telefono.</p></div></li>
+    <li class="kxi rv" style="--d:.08s"><span class="kxn">03</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V30"/><path d="M18 44h12"/><path d="M24 30c-6 0-9-3-9-8"/><path d="M15 22h-3"/><rect x="26" y="8" width="14" height="10" rx="2"/><path d="M24 30c5 0 8-4 8-12"/><circle cx="33" cy="13" r="2.5"/></svg><div><p class="kxh"><b>Stabilizzatori</b><span class="kxu">Movimento</span></p><p>Movimenti fluidi e senza scossoni, anche quando ci muoviamo con te nel locale.</p></div></li>
+    <li class="kxi rv" style="--d:.12s"><span class="kxn">04</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="16" rx="2"/><path d="M16 10h16M16 14h16M16 18h16"/><path d="M24 22v20M16 44l8-6 8 6"/></svg><div><p class="kxh"><b>Luci</b><span class="kxu">Luce</span></p><p>Luci professionali per far rendere al meglio l’ambiente, i prodotti e le persone.</p></div></li>
+    <li class="kxi rv" style="--d:.16s"><span class="kxn">05</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="5" width="12" height="20" rx="6"/><path d="M13 21a11 11 0 0 0 22 0"/><path d="M24 32v10M17 43h14"/><path d="M18 12h4M18 17h4"/></svg><div><p class="kxh"><b>Microfoni professionali</b><span class="kxu">Audio</span></p><p>Audio pulito per interviste e video parlati: si capisce ogni parola.</p></div></li>
+    </ol>
+   </div>
+   <ul class="kxf"><li>Girato e montato da noi</li><li>Formati verticali e orizzontali</li><li>Pronto per social, sito e annunci</li></ul>
+  </div>
  </div>
 </div></section>
 
@@ -1471,7 +1568,7 @@ body.lock #sb{transform:translateY(110%)}
  </div>
 </div></section>
 
-<section class="fin" id="contatto" aria-labelledby="ct-t"><div class="w fg">
+<section class="fin sbgp" id="contatto" aria-labelledby="ct-t"><div class="sbg sb3" aria-hidden="true"></div><div class="w fg">
  <div>
   <div class="lab rv"><b>(10)</b>Contatti</div>
   <h2 id="ct-t" class="rv">Parliamo<br>del tuo <span class="it">progetto.</span></h2>

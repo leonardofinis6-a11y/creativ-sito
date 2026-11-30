@@ -952,56 +952,42 @@ body:before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;bac
  section[id]{scroll-margin-top:7.5rem}
 }
 
-/* attrezzatura professionale: scheda tecnica, drone in evidenza con mirino */
+/* attrezzatura professionale: carosello 3D di 5 card uguali (trascina o scorri) */
 .kit{margin-top:clamp(4rem,8vw,6.5rem)}
-.kith{display:grid;gap:1.6rem;margin-bottom:clamp(2rem,4vw,3rem)}
+.kith{display:grid;gap:1.6rem;margin-bottom:clamp(1rem,2vw,1.6rem)}
 .kith h3{font-size:clamp(2.6rem,6vw,5.2rem)}
-.kxp{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);border-radius:28px;overflow:hidden;background:var(--glass);border:1px solid var(--glass-b);box-shadow:inset 0 1px 0 var(--hi),0 60px 120px -70px rgba(232,72,26,.45)}
-.kxd{display:flex;flex-direction:column;gap:.9rem;padding:clamp(1.3rem,2.8vw,2.4rem);background:linear-gradient(155deg,rgba(232,72,26,.2),transparent 62%);border-right:1px solid var(--b)}
-.kxv{position:relative;aspect-ratio:16/10;margin-bottom:.5rem;border-radius:16px;overflow:hidden;border:1px solid var(--b);background:linear-gradient(rgba(var(--tc),.06) 1px,transparent 1px) 0 33.33%/100% 33.33%,linear-gradient(90deg,rgba(var(--tc),.06) 1px,transparent 1px) 33.33% 0/33.33% 100%,radial-gradient(ellipse at 50% 58%,rgba(232,72,26,.2),transparent 66%),rgba(var(--bgc),.6)}
-.kxc{position:absolute;width:1.1rem;height:1.1rem;border:0 solid var(--o)}
-.kxc:nth-child(1){left:.7rem;top:.7rem;border-width:2px 0 0 2px}.kxc:nth-child(2){right:.7rem;top:.7rem;border-width:2px 2px 0 0}
-.kxc:nth-child(3){left:.7rem;bottom:.7rem;border-width:0 0 2px 2px}.kxc:nth-child(4){right:.7rem;bottom:.7rem;border-width:0 2px 2px 0}
-.kxrec,.kxtc{position:absolute;top:1rem;font:500 .62rem/1 var(--mono);letter-spacing:.16em;color:var(--t)}
-.kxrec{left:2.2rem;display:flex;align-items:center;gap:.4rem}.kxtc{right:2.2rem;color:var(--m)}
-.kxrec i{width:.45rem;height:.45rem;border-radius:50%;background:#E8481A;animation:kxbl 1.2s steps(2) infinite}
-.kxx{position:absolute;left:50%;top:50%;width:1.4rem;height:1.4rem;translate:-50% -50%;background:linear-gradient(var(--m),var(--m)) center/100% 1px no-repeat,linear-gradient(var(--m),var(--m)) center/1px 100% no-repeat;opacity:.45}
-.kxdr{position:absolute;left:50%;top:52%;width:64%;translate:-50% -50%;fill:none;stroke-linecap:round;stroke-linejoin:round;animation:kxfl 4.5s ease-in-out infinite}
-.kxa{stroke:var(--t);stroke-width:5}
-.kxb{stroke:var(--t);stroke-width:1.6;fill:rgb(var(--bgc))}
-.kxm{fill:var(--t)}
-.kxg{stroke:rgba(var(--tc),.18);stroke-width:1;stroke-dasharray:3 4}
-.kxr{stroke:var(--o);stroke-width:2.4;transform-box:fill-box;transform-origin:center;animation:kxsp .28s linear infinite}
-.kxcam{stroke:var(--t);stroke-width:1.6;fill:rgb(var(--bgc))}.kxle{fill:#E8481A}
-.kxk{display:flex;align-items:center;gap:.6rem;font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
-.kxk span{padding:.25rem .5rem;border:1px solid currentColor;border-radius:6px}
-.kxd h4{font:900 clamp(2.2rem,4.2vw,3.6rem)/.9 var(--cd);text-transform:uppercase}
-.kxs{max-width:26rem;color:var(--m)}
-.kxt{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem}
-.kxt li{padding:.4rem .75rem;border:1px solid var(--b2);border-radius:100px;font:500 .72rem/1 Barlow,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--t)}
-.kxd .btn{align-self:flex-start;margin-top:.5rem}
-.kxl{display:flex;flex-direction:column;padding:clamp(1.3rem,2.8vw,2.4rem)}
-.kxlh{display:flex;justify-content:space-between;gap:1rem;padding-bottom:1rem;font:500 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
-.kxl ol{list-style:none;display:flex;flex-direction:column;flex:1}
-.kxi{display:grid;grid-template-columns:2.2rem 2.6rem minmax(0,1fr);align-items:start;gap:.9rem;flex:1;padding:1.25rem .6rem;margin:0 -.6rem;border-top:1px solid var(--b);transition:background .35s,border-color .35s}
-.kxi:hover{background:rgba(232,72,26,.08)}
-.kxn{padding-top:.3rem;font:500 .72rem var(--mono);letter-spacing:.1em;color:var(--m);transition:color .35s}
-.kxi:hover .kxn{color:var(--o2)}
-.kxi svg{width:2.4rem;height:2.4rem;fill:none;stroke:var(--o);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.kxh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.3rem .8rem;margin-bottom:.3rem}
-.kxh b{font:900 clamp(1.3rem,1.8vw,1.6rem)/1 var(--cd);text-transform:uppercase;color:var(--t)}
-.kxu{font:500 .62rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--o2)}
-.kxi p:not(.kxh){color:var(--m);font-size:.95rem;line-height:1.55}
-.kxf{grid-column:1/-1;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--b)}
-.kxf li{display:flex;align-items:center;gap:.7rem;padding:1.1rem clamp(1.3rem,2.8vw,2.4rem);font:500 .74rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--t)}
+.k3{--cw:clamp(14.5rem,64vw,18.5rem);position:relative;perspective:1100px;perspective-origin:50% 40%}
+.k3tr{list-style:none;display:flex;gap:1rem;margin:0 calc(var(--g)*-1);padding:2.6rem calc(50% - var(--cw)/2 + var(--g)) 3rem;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;transform-style:preserve-3d;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.k3tr::-webkit-scrollbar{display:none}
+.k3tr.drag{cursor:grabbing;scroll-snap-type:none}
+.k3c{flex:none;width:var(--cw);scroll-snap-align:center;transform-style:preserve-3d;will-change:transform}
+.k3i{position:relative;display:flex;flex-direction:column;gap:.6rem;height:100%;min-height:17.5rem;padding:1.35rem 1.3rem 1.4rem;border-radius:22px;overflow:hidden;background:linear-gradient(150deg,rgba(var(--tc),.09),rgba(var(--tc),.02) 55%,rgba(232,72,26,.06)),rgba(var(--bg2c),.72);border:1px solid rgba(var(--tc),.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 30px 60px -36px rgba(0,0,0,.8);transition:border-color .5s,box-shadow .5s,background .5s}
+.k3i:before{content:'';position:absolute;inset:0;background:radial-gradient(120% 70% at 0% 0%,rgba(255,255,255,.09),transparent 45%);pointer-events:none}
+.k3c.on .k3i{border-color:rgba(232,72,26,.5);background:linear-gradient(150deg,rgba(232,72,26,.24),rgba(var(--tc),.04) 60%),rgba(var(--bg2c),.78);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 40px 80px -36px rgba(232,72,26,.55);animation:k3fl 5s ease-in-out infinite}
+.k3t{display:flex;justify-content:space-between;align-items:center;font:500 .66rem var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
+.k3t span{padding:.2rem .45rem;border:1px solid currentColor;border-radius:6px}.k3t b{font-weight:500;color:var(--o2)}
+.k3ic{height:4.2rem;display:flex;align-items:center;margin:.5rem 0 auto}
+.k3ic svg{height:100%;width:auto;fill:none;stroke:var(--o);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.k3ic .k3dr{height:3.6rem;stroke-width:1}
+.k3a{stroke:var(--t);stroke-width:7}.k3m{fill:var(--t);stroke:none}.k3b{stroke:var(--t);stroke-width:3;fill:rgb(var(--bgc))}.k3le{fill:#E8481A;stroke:none}
+.k3r{stroke:var(--o);stroke-width:4;transform-box:fill-box;transform-origin:center;animation:kxsp .28s linear infinite}
+.k3c h4{padding-top:.8rem;font:900 clamp(1.35rem,1.8vw,1.6rem)/1 var(--cd);text-transform:uppercase;color:var(--t)}
+.k3p{color:var(--m);font-size:.93rem;line-height:1.55}
+.k3a2{align-self:flex-start;margin-top:.3rem;font:500 .74rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--o2);text-decoration:underline;text-underline-offset:.35em}
+.k3nav{display:flex;align-items:center;justify-content:center;gap:1rem;margin:-1.2rem 0 clamp(1.6rem,3vw,2.4rem)}
+.k3b2{display:grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid rgba(var(--tc),.16);background:rgba(var(--tc),.05);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);cursor:pointer;transition:border-color .3s,background .3s}
+.k3b2:hover{border-color:var(--o);background:rgba(232,72,26,.14)}
+.k3b2 svg{width:1rem;height:1rem;fill:none;stroke:var(--t);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.k3n{min-width:4.5rem;text-align:center;font:500 .74rem var(--mono);letter-spacing:.14em;color:var(--m)}
+.kxf{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--b);border-radius:18px}
+.kxf li{display:flex;align-items:center;gap:.7rem;padding:1rem clamp(1.1rem,2.4vw,2rem);font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--t)}
 .kxf li+li{border-left:1px solid var(--b)}
 .kxf li:before{content:'';flex:none;width:.45rem;height:.45rem;border-radius:50%;background:var(--o)}
 @keyframes kxsp{to{transform:rotate(360deg)}}
-@keyframes kxfl{50%{translate:-50% -54%}}
-@keyframes kxbl{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.kxdr,.kxr,.kxrec i{animation:none}}
-@media (max-width:900px){.kxp{grid-template-columns:minmax(0,1fr)}.kxd{border-right:0;border-bottom:1px solid var(--b)}.kxf{grid-template-columns:minmax(0,1fr)}.kxf li+li{border-left:0;border-top:1px solid var(--b)}}
-@media (max-width:560px){.kxp{border-radius:22px}.kxd .btn{align-self:stretch}.kxi{grid-template-columns:2.3rem minmax(0,1fr);gap:.8rem;padding:1.1rem .4rem;margin:0 -.4rem}.kxn{display:none}.kxi svg{width:2.1rem;height:2.1rem}.kxh{flex-direction:column;align-items:flex-start;gap:.35rem}.kxrec{left:2rem}.kxtc{right:2rem}.kxp{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(var(--bg2c),.82)}}
+@keyframes k3fl{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@media (min-width:1100px){.k3{--cw:18rem}}
+@media (max-width:900px){.kxf{grid-template-columns:minmax(0,1fr)}.kxf li+li{border-left:0;border-top:1px solid var(--b)}}
+@media (prefers-reduced-motion:reduce){.k3r,.k3c.on .k3i{animation:none}.k3c{transform:none!important}}
 
 /* ================= AI & AUTOMAZIONI ================= */
 #ai{--ai-bg:#0E0D0D;--ai-t:#F5F2ED;--ai-m:#A39D95;--ai-line:rgba(245,242,237,.09);--ai-ok:#5BCB8C}
@@ -1438,36 +1424,15 @@ body.lock #sb{transform:translateY(110%)}
  <div class="stkx"><button type="button" class="btn sm g" id="stkr" hidden><span class="tx"><span>Richiudi</span></span></button></div>
  <div class="kit sbgp"><div class="sbg sb2" aria-hidden="true"></div>
   <div class="kith"><div class="lab rv"><b>—</b>Attrezzatura professionale</div><div class="shr"><h3 class="rv">Tutto quello che serve,<br><span class="it">lo portiamo noi.</span></h3><p class="lead rv">Veniamo da te con attrezzatura professionale di ultima generazione: la qualità si vede, e si sente.</p></div></div>
-  <div class="kxp rv">
-   <div class="kxd">
-    <div class="kxv" aria-hidden="true">
-     <i class="kxc"></i><i class="kxc"></i><i class="kxc"></i><i class="kxc"></i>
-     <span class="kxrec"><i></i>REC</span><span class="kxtc">DJI · 00:00:24:12</span><span class="kxx"></span>
-     <svg class="kxdr" viewBox="0 0 240 150" aria-hidden="true">
-       <path class="kxa" d="M120 75L62 38M120 75l58-37M120 75L62 112M120 75l58 37"/>
-       <circle class="kxm" cx="62" cy="38" r="7"/><circle class="kxm" cx="178" cy="38" r="7"/><circle class="kxm" cx="62" cy="112" r="7"/><circle class="kxm" cx="178" cy="112" r="7"/>
-       <circle class="kxg" cx="62" cy="38" r="26"/><circle class="kxg" cx="178" cy="38" r="26"/><circle class="kxg" cx="62" cy="112" r="26"/><circle class="kxg" cx="178" cy="112" r="26"/>
-       <g class="kxr"><path d="M40 38h44"/></g><g class="kxr" style="animation-delay:-.1s"><path d="M156 38h44"/></g><g class="kxr" style="animation-delay:-.2s"><path d="M40 112h44"/></g><g class="kxr" style="animation-delay:-.05s"><path d="M156 112h44"/></g>
-       <rect class="kxb" x="100" y="58" width="40" height="34" rx="9"/>
-       <circle class="kxcam" cx="120" cy="99" r="6"/><circle cx="120" cy="99" r="2.2" class="kxle"/>
-       <path class="kxb" d="M108 66h24"/>
-      </svg>
-    </div>
-    <p class="kxk"><span>01</span>Drone DJI · Anche dall’alto</p>
-    <h4>Riprese con drone</h4>
-    <p class="kxs">Riprese aeree per qualsiasi tipo di lavoro.</p>
-    <ul class="kxt"><li>Attività</li><li>Strutture ricettive</li><li>Immobili</li><li>Eventi</li><li>Cantieri</li></ul>
-    <a class="btn" href="https://wa.me/393392488218?text=Ciao%20Creativ%20Agency%2C%20vorrei%20informazioni%20sulle%20riprese%20con%20drone" target="_blank" rel="noopener"><span class="tx"><span>Chiedi informazioni</span></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg></a>
-   </div>
-   <div class="kxl">
-    <p class="kxlh"><span>Il resto del kit</span><span>04 strumenti</span></p>
-    <ol>
-    <li class="kxi rv" style="--d:.04s"><span class="kxn">02</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="26" height="20" rx="3"/><circle cx="19" cy="25" r="5.5"/><path d="M32 21l10-5v18l-10-5"/><path d="M10 15v-3h8v3"/></svg><div><p class="kxh"><b>Videocamere professionali</b><span class="kxu">Ripresa</span></p><p>Immagini nitide e colori curati, per video che si distinguono da quelli fatti col telefono.</p></div></li>
-    <li class="kxi rv" style="--d:.08s"><span class="kxn">03</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V30"/><path d="M18 44h12"/><path d="M24 30c-6 0-9-3-9-8"/><path d="M15 22h-3"/><rect x="26" y="8" width="14" height="10" rx="2"/><path d="M24 30c5 0 8-4 8-12"/><circle cx="33" cy="13" r="2.5"/></svg><div><p class="kxh"><b>Stabilizzatori</b><span class="kxu">Movimento</span></p><p>Movimenti fluidi e senza scossoni, anche quando ci muoviamo con te nel locale.</p></div></li>
-    <li class="kxi rv" style="--d:.12s"><span class="kxn">04</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="16" rx="2"/><path d="M16 10h16M16 14h16M16 18h16"/><path d="M24 22v20M16 44l8-6 8 6"/></svg><div><p class="kxh"><b>Luci</b><span class="kxu">Luce</span></p><p>Luci professionali per far rendere al meglio l’ambiente, i prodotti e le persone.</p></div></li>
-    <li class="kxi rv" style="--d:.16s"><span class="kxn">05</span><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="5" width="12" height="20" rx="6"/><path d="M13 21a11 11 0 0 0 22 0"/><path d="M24 32v10M17 43h14"/><path d="M18 12h4M18 17h4"/></svg><div><p class="kxh"><b>Microfoni professionali</b><span class="kxu">Audio</span></p><p>Audio pulito per interviste e video parlati: si capisce ogni parola.</p></div></li>
-    </ol>
-   </div>
+  <div class="k3 rv">
+   <ul class="k3tr" id="k3tr" aria-label="Attrezzatura professionale: scorri per vederla tutta">
+    <li class="k3c"><div class="k3i"><p class="k3t"><span>01</span><b>Drone DJI</b></p><div class="k3ic"><svg class="k3dr" viewBox="0 0 240 150" aria-hidden="true"><path class="k3a" d="M120 75L62 38M120 75l58-37M120 75L62 112M120 75l58 37"/><circle class="k3m" cx="62" cy="38" r="8"/><circle class="k3m" cx="178" cy="38" r="8"/><circle class="k3m" cx="62" cy="112" r="8"/><circle class="k3m" cx="178" cy="112" r="8"/><g class="k3r"><path d="M38 38h48"/></g><g class="k3r" style="animation-delay:-.1s"><path d="M154 38h48"/></g><g class="k3r" style="animation-delay:-.2s"><path d="M38 112h48"/></g><g class="k3r" style="animation-delay:-.05s"><path d="M154 112h48"/></g><rect class="k3b" x="98" y="56" width="44" height="38" rx="10"/><circle class="k3b" cx="120" cy="102" r="7"/><circle cx="120" cy="102" r="2.6" class="k3le"/></svg></div><h4>Riprese con drone</h4><p class="k3p">Riprese aeree per qualsiasi tipo di lavoro: attività, strutture ricettive, immobili, eventi e cantieri.</p><a class="k3a2" href="https://wa.me/393392488218?text=Ciao%20Creativ%20Agency%2C%20vorrei%20informazioni%20sulle%20riprese%20con%20drone" target="_blank" rel="noopener">Chiedi informazioni <span aria-hidden="true">→</span></a></div></li>
+    <li class="k3c"><div class="k3i"><p class="k3t"><span>02</span><b>Ripresa</b></p><div class="k3ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="15" width="26" height="20" rx="3"/><circle cx="19" cy="25" r="5.5"/><path d="M32 21l10-5v18l-10-5"/><path d="M10 15v-3h8v3"/></svg></div><h4>Videocamere professionali</h4><p class="k3p">Immagini nitide e colori curati, per video che si distinguono da quelli fatti col telefono.</p></div></li>
+    <li class="k3c"><div class="k3i"><p class="k3t"><span>03</span><b>Movimento</b></p><div class="k3ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44V30"/><path d="M18 44h12"/><path d="M24 30c-6 0-9-3-9-8"/><path d="M15 22h-3"/><rect x="26" y="8" width="14" height="10" rx="2"/><path d="M24 30c5 0 8-4 8-12"/><circle cx="33" cy="13" r="2.5"/></svg></div><h4>Stabilizzatori</h4><p class="k3p">Movimenti fluidi e senza scossoni, anche quando ci muoviamo con te nel locale.</p></div></li>
+    <li class="k3c"><div class="k3i"><p class="k3t"><span>04</span><b>Luce</b></p><div class="k3ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="6" width="24" height="16" rx="2"/><path d="M16 10h16M16 14h16M16 18h16"/><path d="M24 22v20M16 44l8-6 8 6"/></svg></div><h4>Luci</h4><p class="k3p">Luci professionali per far rendere al meglio l’ambiente, i prodotti e le persone.</p></div></li>
+    <li class="k3c"><div class="k3i"><p class="k3t"><span>05</span><b>Audio</b></p><div class="k3ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="5" width="12" height="20" rx="6"/><path d="M13 21a11 11 0 0 0 22 0"/><path d="M24 32v10M17 43h14"/><path d="M18 12h4M18 17h4"/></svg></div><h4>Microfoni professionali</h4><p class="k3p">Audio pulito per interviste e video parlati: si capisce ogni parola.</p></div></li>
+   </ul>
+   <div class="k3nav"><button type="button" class="k3b2" id="k3p" aria-label="Precedente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button><span class="k3n" id="k3n">01 / 05</span><button type="button" class="k3b2" id="k3x" aria-label="Successivo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button></div>
    <ul class="kxf"><li>Girato e montato da noi</li><li>Formati verticali e orizzontali</li><li>Pronto per social, sito e annunci</li></ul>
   </div>
  </div>
@@ -1820,6 +1785,28 @@ $$('[data-s]').forEach(a=>a.addEventListener('click',()=>{$('#p').value=a.datase
  const cycle=()=>{tm.forEach(clearTimeout);tm=T.map(([k,t])=>setTimeout(()=>set(k),t));tm.push(setTimeout(()=>{R.classList.add('fade');setTimeout(()=>{R.classList.remove('fade');if(run)cycle()},500)},LOOP))};
  new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!run){run=true;draw();cycle()}else if(!e.isIntersecting&&run){run=false;tm.forEach(clearTimeout);set(0)}}),{threshold:.15}).observe(R);
  set(0)})();
+
+
+/* attrezzatura: carosello 3D. Ogni card ruota, arretra e si inclina in base alla distanza dal centro */
+(()=>{const t=document.getElementById('k3tr');if(!t)return;
+ const cs=[...t.children],n=document.getElementById('k3n'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;let raf=0,cur=-1;
+ const step=()=>cs[0].offsetWidth+parseFloat(getComputedStyle(t).columnGap||16);
+ function upd(){raf=0;const r=t.getBoundingClientRect(),cx=r.left+r.width/2;let best=0,bd=1e9;
+  cs.forEach((c,i)=>{const b=c.getBoundingClientRect(),d=(b.left+b.width/2-cx)/b.width,a=Math.max(-2.4,Math.min(2.4,d)),ad=Math.abs(a);
+   if(ad<bd){bd=ad;best=i}
+   if(!rm){c.style.transform='translateX('+(-a*14)+'%) translateZ('+(-ad*150)+'px) rotateY('+Math.max(-62,Math.min(62,-a*42))+'deg) rotateZ('+(a*5)+'deg) translateY('+(ad*ad*10)+'px)';c.style.opacity=String(1-Math.min(.6,ad*.3));c.style.zIndex=String(10-Math.round(ad*3))}});
+  if(best!==cur){cur=best;cs.forEach((c,i)=>c.classList.toggle('on',i===best));if(n)n.textContent=String(best+1).padStart(2,'0')+' / '+String(cs.length).padStart(2,'0')}}
+ const go=k=>t.scrollBy({left:k*step(),behavior:rm?'auto':'smooth'});
+ document.getElementById('k3p')?.addEventListener('click',()=>go(-1));document.getElementById('k3x')?.addEventListener('click',()=>go(1));
+ t.addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(upd)},{passive:true});addEventListener('resize',()=>{if(!raf)raf=requestAnimationFrame(upd)});
+ /* trascinamento col mouse (sul telefono basta il dito) */
+ let x0=0,s0=0,dn=false,mv=false;
+ t.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=true;mv=false;x0=e.clientX;s0=t.scrollLeft;t.classList.add('drag')});
+ addEventListener('pointermove',e=>{if(!dn)return;const dx=e.clientX-x0;if(Math.abs(dx)>4)mv=true;t.scrollLeft=s0-dx});
+ addEventListener('pointerup',()=>{if(!dn)return;dn=false;t.classList.remove('drag');const i=Math.round(t.scrollLeft/step());t.scrollTo({left:i*step(),behavior:'smooth'})});
+ t.addEventListener('click',e=>{if(mv){e.preventDefault();e.stopPropagation();mv=false}},true);
+ t.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});t.tabIndex=0;
+ upd();})();
 
 /* --- tema chiaro / scuro --- */
 const root=document.documentElement,tg=$('#tg');

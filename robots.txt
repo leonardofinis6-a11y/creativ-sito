@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Disallow: /social/
+Disallow: /clienti/
+
+Sitemap: https://creativ-agency.it/sitemap.xml

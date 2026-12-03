@@ -1197,6 +1197,14 @@ body.lock #sb{transform:translateY(110%)}
 .wbn .lg{display:flex;align-items:center;width:auto;min-width:8cqw;height:auto;min-height:1.6cqw;border-radius:.5cqw}
 .wbn .lg b{font:400 max(2.2cqw,.62rem)/1 'Instrument Serif',Georgia,serif;letter-spacing:-.01em;white-space:nowrap;color:transparent;transition:color .7s}
 .st2 .wbn .lg{background:none}.st2 .wbn .lg b{color:var(--pp)}
+
+/* LAVORI · filtro per categoria (pillole di vetro, scorrono in orizzontale da telefono) */
+.pfx{display:flex;gap:.5rem;margin:0 0 clamp(1.4rem,3vw,2.2rem);overflow-x:auto;scrollbar-width:none;padding:.2rem 0}
+.pfx::-webkit-scrollbar{display:none}
+.pfx button{flex:none;min-height:2.6rem;padding:0 1.15rem;border-radius:100px;border:1px solid rgba(var(--tc),.16);background:rgba(var(--tc),.05);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1);font:500 .74rem/1 Barlow,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--m);cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.pfx button:hover{border-color:rgba(232,72,26,.5);color:var(--t)}
+.pfx button[aria-pressed=true]{background:var(--o);border-color:var(--o);color:#fff}
+@media (max-width:640px){.pfx{margin-left:calc(var(--g)*-1);margin-right:calc(var(--g)*-1);padding-left:var(--g);padding-right:var(--g)}}
 </style>
 </head>
 <body>
@@ -1417,6 +1425,7 @@ body.lock #sb{transform:translateY(110%)}
   <div class="lab rv"><b>(05)</b>Video e social</div>
   <div class="shr"><h2 id="pf-t" class="rv">Progetti <span class="it">veri,</span><br>attività reali.</h2><p class="lead rv">Video e contenuti social girati e montati da noi, per attività vere. Tocca il primo progetto: si aprono tutti.</p></div>
  </div>
+ <div class="pfx rv" role="group" aria-label="Filtra i lavori per categoria"><button type="button" aria-pressed="true" data-f="tutti">Tutti</button><button type="button" aria-pressed="false" data-f="video">Video</button><button type="button" aria-pressed="false" data-f="social">Social</button><button type="button" aria-pressed="false" data-f="sito">Siti web</button><button type="button" aria-pressed="false" data-f="ecommerce">E-commerce</button></div>
  <div class="stk rv" id="stk">
   <div class="stkc" id="stkc"></div>
   <p class="stkh" aria-hidden="true"><span>Tocca per aprire</span><b id="stkn"></b></p>
@@ -1601,13 +1610,25 @@ const SERVICES=[
 {t:'Digital Advertising',g:'Budget investito, non speso.',d:'Campagne Meta Ads mirate al pubblico giusto, con un report mensile e numeri reali per capire cosa funziona e dove migliorare.',b:'Sai sempre dove va il tuo budget e cosa produce.',ic:'<circle cx="22" cy="26" r="16"/><circle cx="22" cy="26" r="9"/><circle cx="22" cy="26" r="2.5"/><path d="M24 24L40 8M34 8h6v6"/>'},
 {t:'AI & Automazioni',h:'#ai',g:'Meno lavoro ripetitivo, più tempo per i clienti.',d:'Integriamo strumenti di intelligenza artificiale e automazioni nei processi di ogni giorno: risposte, raccolta richieste, contenuti e organizzazione interna.',b:'Processi più rapidi e ordinati, senza complicazioni tecniche.',ic:'<rect x="13" y="13" width="22" height="22" rx="3"/><path d="M19 13V7M24 13V7M29 13V7M19 41v-6M24 41v-6M29 41v-6M13 19H7M13 24H7M13 29H7M41 19h-6M41 24h-6M41 29h-6"/><path d="M20 29l4-10 4 10M21.6 25.5h4.8"/>'}];
 
+/* LAVORI · foto e video veri
+   Metti i file nella cartella media/ (es. media/lavoro-forno-mady.mp4 e media/lavoro-forno-mady.jpg),
+   poi nella riga del progetto sostituisci  img:null, video:null  con
+   img:'media/lavoro-forno-mady.jpg', video:'media/lavoro-forno-mady.mp4'
+   Basta anche solo la foto. Finché restano null si vede il segnaposto con le iniziali.
+   Video verticale 9:16, mp4 sotto i 9 MB; foto jpg verticale (la copertina del video). */
 const PROJECTS=[
-{c:'Jel Wash',ini:'JW',s:'Automotive · Car wash',k:'video',gx:'28%',gy:'30%',tags:['Video production','Contenuti promozionali','Più sedi'],d:'Produzione video e contenuti promozionali per il settore automotive e car wash, con attività su più sedi.',l:'Contenuti pensati per presentare il servizio in modo chiaro e riconoscibile, con una comunicazione coerente tra le diverse sedi.',img:'media/jel-wash.jpg',video:'media/jel-wash.mp4'},
-{c:'Agenzia Generali · Piazza Matteotti',ini:'FQ',s:'Francesca Quaranta · Assicurazioni',k:'video',gx:'25%',gy:'40%',tags:['Video','Sottotitoli e grafiche','Social'],d:'Video per i social dell’Agenzia Generale di Chiavari in Piazza Matteotti: Francesca Quaranta spiega in modo semplice i temi assicurativi, con sottotitoli e grafiche animate.',l:'Formati brevi e riconoscibili, pensati per farsi capire al primo ascolto e costruire fiducia.',img:'media/quaranta.jpg',video:'media/quaranta.mp4'},
-{c:'Ardesia Mangini',ini:'AM',s:'Angela Mangini · Ardesia B2B',k:'social',gx:'70%',gy:'25%',tags:['Gestione social','B2B','Contatti'],d:'Gestione dei social e video per Ardesia Mangini: Angela Mangini racconta l’azienda di famiglia, la lavorazione e le cave di ardesia.',l:'Una comunicazione pensata per il mercato B2B, per far conoscere il materiale e portare contatti da clienti professionali.',img:'media/ardesia-mangini.jpg',video:'media/ardesia-mangini.mp4'},
-{c:'Country Line Dance',ini:'TR',s:'Tiziana Rebora · Scuola di ballo',k:'video',gx:'65%',gy:'65%',tags:['Video','Social','Corsi'],d:'Video per raccontare i corsi di Country Line Dance di Tiziana Rebora: la sala, il gruppo, i passi e l’energia delle lezioni.',l:'Contenuti dinamici, a ritmo di musica, per far venire voglia di provare.',img:'media/tiziana-rebora.jpg',video:'media/tiziana-rebora.mp4'},
-{c:'A due passi dal mare',ini:'DP',s:'Villa · Casa vacanze Airbnb',k:'video',gx:'40%',gy:'30%',tags:['Video su misura','Ospitalità','Airbnb'],d:'Video su misura per la villa «A due passi dal mare», una casa vacanze su Airbnb: gli ambienti, la piscina e la vista.',l:'Un tour che mostra la casa come la vivrebbe un ospite, pensato per l’annuncio e per i social.',img:'media/due-passi-dal-mare.jpg',video:'media/due-passi-dal-mare.mp4'},
-{c:'Fruttissima',ini:'FR',s:'Ortofrutta',k:'video',gx:'35%',gy:'70%',tags:['Video','Contenuti social'],d:'Produzione di video e contenuti per la comunicazione social di un’attività nel settore ortofrutticolo.',l:'Contenuti che valorizzano i prodotti e rendono la comunicazione quotidiana più viva e riconoscibile.',img:'media/fruttissima.jpg',video:'media/fruttissima.mp4'}];
+{c:'Jel Wash',cat:['video'],ini:'JW',s:'Automotive · Car wash',k:'video',gx:'28%',gy:'30%',tags:['Video production','Contenuti promozionali','Più sedi'],d:'Produzione video e contenuti promozionali per il settore automotive e car wash, con attività su più sedi.',l:'Contenuti pensati per presentare il servizio in modo chiaro e riconoscibile, con una comunicazione coerente tra le diverse sedi.',img:'media/jel-wash.jpg',video:'media/jel-wash.mp4'},
+{c:'Agenzia Generali · Piazza Matteotti',cat:['video','social'],ini:'FQ',s:'Francesca Quaranta · Assicurazioni',k:'video',gx:'25%',gy:'40%',tags:['Video','Sottotitoli e grafiche','Social'],d:'Video per i social dell’Agenzia Generale di Chiavari in Piazza Matteotti: Francesca Quaranta spiega in modo semplice i temi assicurativi, con sottotitoli e grafiche animate.',l:'Formati brevi e riconoscibili, pensati per farsi capire al primo ascolto e costruire fiducia.',img:'media/quaranta.jpg',video:'media/quaranta.mp4'},
+{c:'Forno MADY',ini:'FM',cat:['video','social'],s:'Panifici · Chiavari, Rapallo, Riva Trigoso, Moneglia',k:'social',gx:'30%',gy:'35%',tags:['Video','Post social','Gestione mensile'],d:'Video e post per i social di Forno MADY, con i panifici di Chiavari, Rapallo, Riva Trigoso e Moneglia.',l:'Una gestione mensile continuativa, con contenuti regolari su prodotti e punti vendita.',
+ img:null, video:null},
+{c:'Ardesia Mangini',cat:['social','sito'],ini:'AM',s:'Angela Mangini · Ardesia B2B',k:'social',gx:'70%',gy:'25%',tags:['Gestione social','B2B','Contatti'],d:'Gestione dei social e video per Ardesia Mangini: Angela Mangini racconta l’azienda di famiglia, la lavorazione e le cave di ardesia.',l:'Una comunicazione pensata per il mercato B2B, per far conoscere il materiale e portare contatti da clienti professionali.',img:'media/ardesia-mangini.jpg',video:'media/ardesia-mangini.mp4'},
+{c:'Country Line Dance',cat:['video','social'],ini:'TR',s:'Tiziana Rebora · Scuola di ballo',k:'video',gx:'65%',gy:'65%',tags:['Video','Social','Corsi'],d:'Video per raccontare i corsi di Country Line Dance di Tiziana Rebora: la sala, il gruppo, i passi e l’energia delle lezioni.',l:'Contenuti dinamici, a ritmo di musica, per far venire voglia di provare.',img:'media/tiziana-rebora.jpg',video:'media/tiziana-rebora.mp4'},
+{c:'A due passi dal mare',cat:['video'],ini:'DP',s:'Villa · Casa vacanze Airbnb',k:'video',gx:'40%',gy:'30%',tags:['Video su misura','Ospitalità','Airbnb'],d:'Video su misura per la villa «A due passi dal mare», una casa vacanze su Airbnb: gli ambienti, la piscina e la vista.',l:'Un tour che mostra la casa come la vivrebbe un ospite, pensato per l’annuncio e per i social.',img:'media/due-passi-dal-mare.jpg',video:'media/due-passi-dal-mare.mp4'},
+{c:'Fruttissima',cat:['video','social'],ini:'FR',s:'Ortofrutta',k:'video',gx:'35%',gy:'70%',tags:['Video','Contenuti social'],d:'Produzione di video e contenuti per la comunicazione social di un’attività nel settore ortofrutticolo.',l:'Contenuti che valorizzano i prodotti e rendono la comunicazione quotidiana più viva e riconoscibile.',img:'media/fruttissima.jpg',video:'media/fruttissima.mp4'},
+{c:'Erboristeria I Rimedi di Nonna Maria',ini:'NM',cat:['video'],s:'Erboristeria',k:'video',gx:'45%',gy:'60%',tags:['Video','Social'],d:'Video per i social dell’Erboristeria I Rimedi di Nonna Maria.',l:'Video verticali per presentare l’erboristeria e i suoi prodotti.',
+ img:null, video:null},
+{c:'Just Protein',ini:'JP',cat:['ecommerce'],g:'E-commerce',s:'Negozio online · Shopify',k:'web',gx:'60%',gy:'30%',tags:['Shopify','Catalogo prodotti','Negozio online'],d:'Catalogo prodotti e negozio online su Shopify per Just Protein.',l:'Struttura del catalogo e configurazione del negozio, pronto per vendere anche da telefono.',
+ img:null, video:null}];
 /* siti web: il primo è un cliente vero, gli altri sono siti d'esempio (concept) creati da noi per ogni tipo di attività */
 const CON='Un sito d’esempio creato da Creativ per mostrare cosa possiamo costruire: ogni sito vero lo disegniamo sulla tua attività, con i tuoi testi, foto e colori.';
 const SITES=[
@@ -1664,6 +1685,12 @@ function makeStack(id,items,label,kind){const R=$('#'+id),C=$('#'+id.replace('st
   $('#pdl').innerHTML=p.tags.map(t=>`<li>${t}</li>`).join('');$('#pdc').dataset.s=kind;$('#pdh').textContent=p.g=='Concept'?'Cosa contiene':'Cosa abbiamo fatto';
   if(pd.showModal){pd.showModal();document.body.classList.add('lock','pdo');$$('.stc video').forEach(v=>v.pause())}})}
 makeStack('stk',PROJECTS,'progetti','Video Production');
+/* filtro dei lavori: ricostruisce la pila con i soli progetti della categoria e la apre */
+$$('.pfx button').forEach(b=>b.onclick=()=>{const f=b.dataset.f,L=f=='tutti'?PROJECTS:PROJECTS.filter(p=>(p.cat||[]).includes(f));
+ $$('.pfx button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ makeStack('stk',L,L.length==1?'progetto':'progetti','Video Production');
+ $$('#stkc video').forEach(v=>vio.observe(v));
+ if(f!='tutti')$('#stkc .pjb').click()});
 makeStack('stk2',SITES,'siti','Web Design & Development');
 const closePd=()=>{if(pd.open)pd.close()};
 pd.addEventListener('close',()=>{document.body.classList.remove('lock','pdo');$('#pdm').innerHTML='';$$('.stc video').forEach(v=>{vio.unobserve(v);vio.observe(v)})});
